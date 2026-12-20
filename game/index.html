@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dawn Ring Run — a sunrise flight game</title>
+<style>
+  html,body{margin:0;height:100%;background:#0b1626;overflow:hidden;font-family:Georgia,'Times New Roman',serif}
+  #wrap{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:radial-gradient(120% 100% at 50% 0%,#1d3557 0%,#0b1626 70%)}
+  canvas{display:block;width:min(100vw,177.78vh);height:min(56.25vw,100vh);box-shadow:0 24px 80px rgba(0,0,0,.55);cursor:crosshair}
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="sky" width="1280" height="720" aria-label="Dawn Ring Run flight game"></canvas></div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
